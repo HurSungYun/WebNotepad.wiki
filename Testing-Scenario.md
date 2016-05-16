@@ -1,7 +1,7 @@
-Feature: Note
+# Feature: Note
 
 
-Scenario: Add New Note
+## Scenario: Add New Note
 
 +  Given the main page
 
@@ -17,7 +17,17 @@ Scenario: Add New Note
 
 +  And subject and content of note are "addNewNote" and "addNewNote_content"
 
-Scenario: Edit Note
+## Scenario: Show Note
+
++  Given the main page
+
++  And one note is created already with "showNote" and "showNote_content"
+
++  When I click the note box
+
++  Then the note named "showNote" and "showNote_content" is shown
+
+## Scenario: Edit Note
 
 +  Given the main page
 
@@ -37,7 +47,7 @@ Scenario: Edit Note
 
 
 
-Scenario: Delete Note
+## Scenario: Delete Note
 
 +  Given the main page
 
@@ -48,4 +58,3 @@ Scenario: Delete Note
 +  And wait until the message is shown for "2" seconds
 
 +  Then I should see the message "note is deleted successfully"
-
