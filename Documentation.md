@@ -57,7 +57,7 @@
 |$scope.untagLabel| |untag label that is selected($scope.selectedLabel) to all notes in $scope.checkList|
 |$scope.deleteNoteList| |delete every note in the $scope.checkList|
 |$scope.changeCreateMode| |change the form to create mode|
-|$scope.newNote| ||
-|$scope.showNote|pNote| |
-|$scope.editNote| | |
-|$scope.deleteNote|pNote| |
+|$scope.newNote| |make new note and return it with data|
+|$scope.showNote|pNote|showing information of note in pNote. Give it to $scope.subject and other things.|
+|$scope.editNote| |edit current showing note information|
+|$scope.deleteNote|pNote|delete Note. If pNote is null, it deletes current showing note. Otherwise, it deletes pNote(from $scope.deleteNoteList)|
