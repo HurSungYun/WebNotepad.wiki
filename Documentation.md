@@ -1,33 +1,33 @@
+# Database Schema
 
-# WebNotepad Documentation
+# Javascript / AngularJS API
 
-## Javascript / AngularJS API
+## Variables
 
-### Variables
-
-| Variable Name | Description |
-|---------------|-------------|
-|$scope.formReadonly|This checks the note view is read mode or edit mode|
+| Variable Name | Description |Member|
+|---------------|-------------|------|
+|$scope.formReadonly|This variable checks the note view is read mode or edit mode|
 |$scope.checkList|This variable stores id list of checked note|
 |$scope.updatedAt|This variable stores and showing updatedAt value of current note|
 |$scope.alertMsg|This is string that shows uppermost bar. This is use for noticing something to user|
-|$scope.notes|Get all notes list from server and store it|
-|$scope.notesNumber|number of notes|
-|$scope.labels|store information of label|
+|$scope.notes|Get all notes list from server and store it|subject, content, eid, updatedAt|
+|$scope.notesNumber|store number of all notes|
+|$scope.labels|store information of label|item, notes|
 |$scope.curNoteId|id of current showing note|
-|$scope.subject|subject of|
-|$scope.content|content of|
+|$scope.subject|subject of current showing note|
+|$scope.content|content of current showing note|
 |$scope.editMode|signal bit for telling note view is editmode or createmode|
-|$scope.showingNotes|note that showing at note list view|
+|$scope.showingNotes|note that showing at note list view|subject, content, eid, updatedAt|
 |$scope.selectedLabel|id of selected label|
 |$scope.selectedLabelName|name of selected label|
 |$scope.changingLabelName|store name for change label name (temporary)|
 |$scope.newLabelName|store name for new label name (temporary)|
 |$scope.noteSearch|ng-model for noteSearch|
 |$scope.somethingFiltered|flag noticing something is filtered or not|
-|$scope.initFlag|
+|$scope.initFlag|check and store state stack if false when page is shown first|
+|$scope.*_save|save state data|
 
-### functions
+## functions
 
 | Function Name | Parameter | Description |
 |---------------|-----------|-------------|
