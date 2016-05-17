@@ -31,33 +31,33 @@
 
 | Function Name | Parameter | Description |
 |---------------|-----------|-------------|
-|findLabelIndexById|label_id|             |
-|findNoteIndexById|note_id|             |
-|setShowNote|pSubject, pContent, pUpdatedAt, pNoteId|             |
-|setShowLabel|pId, pName| |
-|$scope.doParameter||Due to async, it is called twice|
+|findLabelIndexById|label_id|find label index of $scope.labels that matches label_id|
+|findNoteIndexById|note_id|find note index of $scope.notes that matches note_id|
+|setShowNote|pSubject, pContent, pUpdatedAt, pNoteId|set values of showing notes. If null, not changed|
+|setShowLabel|pId, pName|set values of showing label. If null, not changed|
+|$scope.doParameter||get the first showing label and notes and show them. Due to async, it is called twice but no problem|
 |$scope.initParameter|note, label|get parameter when refreshing the page|
-|$scope.formChangeEdit| | |
-|$scope.formChangeRead| | |
-|$scope.searchingFilter| |when input some string in search input, check something is filtered or not|
-|$scope.saveCurrentState| | |
-|$scope.getCurrentState| | |
-|$scope.pushHistory|pLabel,pNote| |
-|$scope.checkNote|pNote|when check the checkbox, add id of it to list|
-|$scope.uncheckNote|idx|when it call once again, uncheck it|
-|$scope.uncheckAll| |if label is changed, initialze list|
-|$scope.makeShowingNotesEmpty| | |
-|scope.getNotesFromLabel|label_eid|get notes from list with checking whether it need to be shown|
-|$scope.changeLabel|pLabel|chenage label when click the label|
+|$scope.formChangeEdit| |change the note form to Edit mode|
+|$scope.formChangeRead| |change the note form to Read mode|
+|$scope.searchingFilter| |when input some string in $scope.noteSearch, check something is filtered or not|
+|$scope.saveCurrentState| |save current state when click note or label|
+|$scope.getCurrentState| |get the stored state when browser back button is triggered|
+|$scope.pushHistory|pLabel,pNote|call saveCurrentState and change url|
+|$scope.checkNote|pNote|when check the checkbox of a note, add id of it to list|
+|$scope.uncheckNote|idx|when $scope.checkNote call once again, uncheck it|
+|$scope.uncheckAll| |if label is changed, initialze list as []|
+|$scope.makeShowingNotesEmpty| |make $scope.showingnote as []|
+|scope.getNotesFromLabel|label_eid|store $scope.showingNotes from $scope.notes if it need to be shown|
+|$scope.changeLabel|pLabel|change label when user click the label|
 |$scope.initLabel| |When 'All' label is clicked, show all notes|
-|$scope.deleteLabel| | |
-|$scope.newLabel| | |
-|$scope.editLabel| | |
-|$scope.tagLabel|pLabel| |
-|$scope.untagLabel| | |
-|$scope.deleteNoteList| | |
-|$scope.changeCreateMode| | |
-|$scope.newNote| | |
+|$scope.deleteLabel| |delete label when triggered by user|
+|$scope.newLabel| |add new label to $scope.labels when user creates it|
+|$scope.editLabel| |edit label name|
+|$scope.tagLabel|pLabel|tag pLabel to all notes in $scope.checkList|
+|$scope.untagLabel| |untag label that is selected($scope.selectedLabel) to all notes in $scope.checkList|
+|$scope.deleteNoteList| |delete every note in the $scope.checkList|
+|$scope.changeCreateMode| |change the form to create mode|
+|$scope.newNote| ||
 |$scope.showNote|pNote| |
 |$scope.editNote| | |
 |$scope.deleteNote|pNote| |
