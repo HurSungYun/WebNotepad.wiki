@@ -1,5 +1,7 @@
 # Database Schema
 
+![noteandlabel](https://cloud.githubusercontent.com/assets/8033896/15382237/269dd034-1dc3-11e6-8b14-3db946d42d9a.png)
+
 # Javascript / AngularJS API
 
 ## Variables
